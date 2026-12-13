@@ -1,0 +1,15 @@
+# Internal reference workbooks & raw data
+*.xlsx
+*.xls
+*.csv
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.agent/
+# Local secrets (preventive)
+.env
+.env.*

@@ -1,0 +1,95 @@
+:root {
+  --stp-navy: #153678;
+  --stp-navy-dark: #0e2452;
+  --stp-orange: #F36F21;
+  --stp-orange-soft: #fff3eb;
+
+  --bg-page: #f4f6fa;
+  --bg-card: #ffffff;
+  --bg-subtle: #eef2f8;
+  --bg-input: #ffffff;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --border-color: #d1d5db;
+
+  --status-green-bg: #ecfdf5;
+  --status-green-border: #10b981;
+  --status-green-text: #065f46;
+
+  --status-yellow-bg: #fffbeb;
+  --status-yellow-border: #f59e0b;
+  --status-yellow-text: #92400e;
+
+  --status-red-bg: #fef2f2;
+  --status-red-border: #ef4444;
+  --status-red-text: #991b1b;
+
+  --amber-bg: #fff7ed;
+  --amber-border: #f97316;
+  --amber-text: #9a3412;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(21, 54, 120, 0.10);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+[data-theme="dark"] {
+  --bg-page: #0f172a;
+  --bg-card: #1e293b;
+  --bg-subtle: #273549;
+  --bg-input: #0f172a;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-color: #334155;
+  --stp-orange-soft: #3b2416;
+
+  --status-green-bg: #064e3b;
+  --status-green-border: #34d399;
+  --status-green-text: #d1fae5;
+
+  --status-yellow-bg: #78350f;
+  --status-yellow-border: #fbbf24;
+  --status-yellow-text: #fef3c7;
+
+  --status-red-bg: #7f1d1d;
+  --status-red-border: #f87171;
+  --status-red-text: #fee2e2;
+
+  --amber-bg: #431407;
+  --amber-border: #fb923c;
+  --amber-text: #ffedd5;
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-theme="auto"] {
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --bg-subtle: #273549;
+    --bg-input: #0f172a;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border-color: #334155;
+    --stp-orange-soft: #3b2416;
+
+    --status-green-bg: #064e3b;
+    --status-green-border: #34d399;
+    --status-green-text: #d1fae5;
+
+    --status-yellow-bg: #78350f;
+    --status-yellow-border: #fbbf24;
+    --status-yellow-text: #fef3c7;
+
+    --status-red-bg: #7f1d1d;
+    --status-red-border: #f87171;
+    --status-red-text: #fee2e2;
+
+    --amber-bg: #431407;
+    --amber-border: #fb923c;
+    --amber-text: #ffedd5;
+  }
+}

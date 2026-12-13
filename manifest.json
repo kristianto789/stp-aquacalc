@@ -1,0 +1,19 @@
+{
+  "name": "STP AquaCalc — Field Aquaculture Calculator",
+  "short_name": "STP AquaCalc",
+  "description": "Offline-first shrimp aquaculture field calculator for PT Suri Tani Pemuka / Japfa Aquaculture India.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#153678",
+  "theme_color": "#153678",
+  "icons": [
+    {
+      "src": "./assets/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
